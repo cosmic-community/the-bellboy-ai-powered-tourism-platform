@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --neon-blue: #00B8FF;
+    --deep-cyan: #0096D6;
+    --aqua-green: #00FFD1;
+    --navy-blue: #002B4F;
+    --light-cyan: #E6FFFF;
+  }
+  
+  * {
+    @apply border-gray-700;
+  }
+  
+  body {
+    @apply bg-neon-navy text-glow;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-lg border border-primary/20 rounded-2xl;
+  }
+  
+  .neon-border {
+    @apply border-2 border-primary;
+    box-shadow: 0 0 10px rgba(0, 184, 255, 0.3);
+  }
+  
+  .neon-text {
+    @apply text-glow;
+    text-shadow: 0 0 10px rgba(230, 255, 255, 0.5);
+  }
+  
+  .neon-glow {
+    box-shadow: 0 0 20px rgba(0, 184, 255, 0.3);
+  }
+  
+  .neon-glow-lg {
+    box-shadow: 0 0 40px rgba(0, 184, 255, 0.4);
+  }
+  
+  .gradient-neon {
+    background: linear-gradient(135deg, #002B4F 0%, #0096D6 50%, #00FFD1 100%);
+  }
+  
+  .gradient-neon-reverse {
+    background: linear-gradient(135deg, #00FFD1 0%, #0096D6 50%, #002B4F 100%);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+  
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+}
